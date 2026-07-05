@@ -1,0 +1,14 @@
+# model checkpoints (~98 MB each)
+*.pth
+
+# data
+data/
+datasets/
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.log
+
+# os
+.DS_Store
